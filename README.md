@@ -4,7 +4,7 @@ A lightweight desktop presentation timer with a floating clock, adjustable opaci
 
 ## Downloads
 
-Download the executable for your platform from [GitHub Releases](../../releases). The Windows version includes a system tray; the macOS version provides the main window.
+Download the executable for your platform from [GitHub Releases](../../releases). The macOS executable is built for Apple Silicon (arm64).
 
 ## Build locally
 
@@ -18,4 +18,4 @@ Settings are saved in the current user's application configuration directory.
 
 ## Releases
 
-Push a tag such as `v0.1.0` to run GitHub Actions. Tests run on Windows and macOS first; if they pass, the workflow builds both platform executables and attaches them to a GitHub Release.
+Push a tag such as `v0.1.0` to run GitHub Actions. Tests run on Windows and Apple Silicon macOS first; if they pass, the workflow builds both platform executables and attaches them to a GitHub Release.
