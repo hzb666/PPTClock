@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-14]
+        os: [windows-latest, macos-15-intel]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -35,7 +35,7 @@ jobs:
           - os: windows-latest
             platform: windows-x86_64
             binary: ppt-clock.exe
-          - os: macos-14
+          - os: macos-15-intel
             platform: macos-x86_64
             binary: ppt-clock
     runs-on: ${{ matrix.os }}
